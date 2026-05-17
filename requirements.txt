@@ -1,0 +1,6 @@
+Flask
+plotly
+scikit-learn
+pandas
+numpy
+gunicorn
